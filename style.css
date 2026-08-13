@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #065A82;
+}
+
+h2 {
+    margin-top: -30px;
+    margin-bottom: 30px;
+}
+
+.container {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    margin-top: 15vh;
+    width: 20rem;
+    height: 30rem;
+    margin-left: 40%;
+    background-color: #9EB3C2;
+    border-radius: 2rem;
+}
+
+input {
+    border: none;
+    border-radius: 1rem;
+    width: 100%;
+    height: 2rem;
+    margin: 1rem 0 0 0 ;
+    background-color: #21295C;
+    color: white;
+    padding-left: 1rem;
+    outline: 2px solid rgb(18, 66, 128);
+}
+
+.dropDown {
+    display: flex;   
+}
+
+.select-container {
+    display: flex;
+    margin: 20px 0 20px 0;
+}
+
+.select-container img {
+    max-width: 1.5rem;
+    margin: 0 -1.5rem 0 1rem;
+}
+
+select {
+    background-color: #21295C;
+    color: white;
+    border-radius: 3rem;
+    border: none;
+    outline: 2px solid white;
+    margin: 0 1rem 0 2rem;
+    width: 100%;
+}
+
+.options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgb(12, 56, 92);
+    border-radius: 1rem;
+    padding: 5px;
+    background-color: #1C7293;
+    width: 100%;
+}
+
+i {
+    margin-left: 6rem;
+}
+
+.msg {
+    margin: 1.5rem 0 1.5rem 0;
+    font-size: larger;
+}
+
+button {
+    background-color: #044766;
+    width: 100%;
+    height: 3rem;
+    border: 2px solid rgb(211, 196, 196);
+    border-radius: 2rem;
+    color: #d6e1e7;
+    font-size: medium;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px black;
+}
